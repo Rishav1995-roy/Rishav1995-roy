@@ -4,6 +4,8 @@ name: Weekly package report email
 # labelled "weekly-package-report", opened every Monday by the Claude
 # scheduled task that checks the pub.dev package repos. GitHub does not
 # notify you about issues opened as yourself, so this sends the email.
+# Only people with write access can label an issue (no issue template here
+# applies this label), so the label alone gates the email.
 on:
   issues:
     types: [opened, labeled]
@@ -21,7 +23,6 @@ jobs:
     if: >-
       github.event_name == 'workflow_dispatch' ||
       (contains(github.event.issue.labels.*.name, 'weekly-package-report') &&
-       github.event.issue.user.login == github.repository_owner &&
        (github.event.action == 'opened' || github.event.label.name == 'weekly-package-report'))
     runs-on: ubuntu-latest
     concurrency:
