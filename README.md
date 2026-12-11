@@ -74,10 +74,10 @@ Real-time object detection in Flutter using native ML Kit via platform channels 
 ### Writing on Medium
 
 <!-- BLOG-POST-LIST:START -->
+- 📝 [Using any Flutter widget as a Google Maps marker, with real info windows](https://medium.com/@debroyrishab/using-any-flutter-widget-as-a-google-maps-marker-with-real-info-windows-3b9f1f2e8fc6?source=rss-ed14b65382f0------2)
 - 📝 [100+ Downloads, ₹0 on Ads: What 12 Weeks of Building an AI Astrology App Taught Us](https://medium.com/@debroyrishab/100-downloads-0-on-ads-what-12-weeks-of-building-an-ai-astrology-app-taught-us-0290f1f5ce45?source=rss-ed14b65382f0------2)
 - 📝 [Scrolling to an index in a Flutter list with items of different heights](https://medium.com/@debroyrishab/scrolling-to-an-index-in-a-flutter-list-with-items-of-different-heights-aec1bf8b11b8?source=rss-ed14b65382f0------2)
 - 📝 [12 Flutter packages I built and open-sourced](https://medium.com/@debroyrishab/12-flutter-packages-i-built-and-open-sourced-019f0a62f3e2?source=rss-ed14b65382f0------2)
-- 📝 [The Horoscope You Read Every Morning Probably Isn’t Yours](https://medium.com/@debroyrishab/the-horoscope-you-read-every-morning-probably-isnt-yours-27b98237f431?source=rss-ed14b65382f0------2)
-- 📝 [Calm Before Chaos: What the Vedic Morning Routine Gets Right](https://medium.com/@debroyrishab/calm-before-chaos-what-the-vedic-morning-routine-gets-right-5ec4a3cab429?source=rss-ed14b65382f0------2)<!-- BLOG-POST-LIST:END -->
+- 📝 [The Horoscope You Read Every Morning Probably Isn’t Yours](https://medium.com/@debroyrishab/the-horoscope-you-read-every-morning-probably-isnt-yours-27b98237f431?source=rss-ed14b65382f0------2)<!-- BLOG-POST-LIST:END -->
 
 <sub>More on <a href="https://medium.com/@debroyrishab">Medium</a>.</sub>
