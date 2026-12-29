@@ -10,9 +10,9 @@ I take products from idea to production: Flutter apps, Node/TypeScript and Pytho
 
 ### Shipped
 
-- **Hasta AI** (founder) - AI Vedic astrology app, live on Google Play. Flutter, FastAPI, PostgreSQL, Redis, Claude (chat and vision).
+- **Hasta AI** (Founder) - AI Vedic astrology app, live on Google Play. Flutter, FastAPI, PostgreSQL, Redis, Claude (chat and vision).
   [hastaai.in](https://hastaai.in) · [Google Play](https://play.google.com/store/apps/details?id=in.hasta)
-- **[Koshex](https://koshex.com)** (lead mobile engineer) - SEBI-compliant investing app with 500K+ downloads. Mutual funds, gold, KYC and payments, built in Flutter with BLoC.
+- **[Koshex](https://koshex.com)** (Lead mobile engineer) - SEBI-compliant investing app with 500K+ downloads. Mutual funds, gold, KYC and payments, built in Flutter with BLoC.
 
 ### Open source
 
